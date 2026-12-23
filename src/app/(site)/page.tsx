@@ -170,14 +170,6 @@ export default function WorkPage() {
                 <span className="mono muted" style={{ fontSize: 13 }}>15 min · video call</span>
               </div>
             </div>
-            <div className="stack" style={{ gap: 10 }}>
-              <span className="muted" style={{ fontSize: 14 }}>Pick any free slot, shown in your time zone</span>
-              <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }} aria-hidden>
-                {['09:30', '10:00', '13:30', '15:00', '16:30'].map((t) => (
-                  <span key={t} className={t === '10:00' ? 'slot on' : 'slot'}>{t}</span>
-                ))}
-              </div>
-            </div>
             <a className="btn" href={LINKS.cal}>Book a call <span className="arr" aria-hidden>→</span></a>
           </div>
         </Reveal>
