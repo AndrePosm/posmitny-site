@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Stockholm study</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="page.css">
+</head>
+<body>
+<canvas id="c" role="img" aria-label="A drawn Stockholm: old town, waterfront, university, city hall and archipelago around one bay, through the seasons"></canvas>
+<div class="shade side"></div><div class="shade foot"></div>
+<div class="load" id="load"><p>Building Stockholm</p><i><b id="bar"></b></i></div>
+<header>
+  <a href="#top">André Posmitny</a>
+  <nav aria-label="Main"><a href="https://posmitny.com/">Work</a><a href="#top" aria-current="page">About</a><a href="https://posmitny.com/me">Life</a><a href="https://posmitny.com/">CV</a><a href="#philosophy">Contact</a></nav>
+</header>
+<main id="top">
+  <section class="hero" data-u="0,.30"><div>
+    <div class="copy">
+      <p class="eye">About</p>
+      <h1>A year in Stockholm</h1>
+      <p class="lead">One turn around the bay, from a spring dawn to a white night</p>
+    </div>
+  </div></section>
+
+  <section id="sweden" data-u="1,1.42"><div>
+    <div class="copy">
+      <p class="eye">Summer</p>
+      <h2>My story and Sweden</h2>
+      <p class="hold">Text to come: how Sweden became part of my life. Two or three short paragraphs fit here.</p>
+      <figure class="ph" style="--r:3/2"><span>Photo, 3:2</span></figure>
+    </div>
+  </div></section>
+
+  <section id="journey" data-u="2,2.44"><div>
+    <div class="copy">
+      <p class="eye">Autumn</p>
+      <h2>My professional journey</h2>
+      <ol class="steps">
+        <li><b>AlbaNova University Center</b><span>Role and years to come</span></li>
+        <li><b>Stockholm University</b><span>Role and years to come</span></li>
+        <li><b>EPAM</b><span>Role and years to come</span></li>
+        <li><b>Product development</b><span>What I build now, in one line</span></li>
+      </ol>
+    </div>
+  </div></section>
+
+  <section id="physical" class="long" data-u="3,3.52"><div>
+    <div class="copy">
+      <p class="eye">From plan to place</p>
+      <h2>Physical projects</h2>
+      <ul class="cards">
+        <li><figure class="ph" style="--r:1/1"><span>Photo</span></figure><div><b>Scientific laboratories</b><span>Project text to come</span></div></li>
+        <li><figure class="ph" style="--r:1/1"><span>Photo</span></figure><div><b>Indoor sports facilities</b><span>Project text to come</span></div></li>
+        <li><figure class="ph" style="--r:1/1"><span>Photo</span></figure><div><b>Outdoor sports facilities</b><span>Project text to come</span></div></li>
+      </ul>
+    </div>
+  </div></section>
+
+  <section id="sports" data-u="4,4.40"><div>
+    <div class="copy">
+      <p class="eye">Winter</p>
+      <h2>Sports and coaching</h2>
+      <p class="hold">Text to come: training, the athletes I worked with, and competitions in Sweden and Europe.</p>
+      <div class="pair"><figure class="ph" style="--r:4/5"><span>Photo, 4:5</span></figure><figure class="ph" style="--r:4/5"><span>Photo, 4:5</span></figure></div>
+    </div>
+  </div></section>
+
+  <section class="still" data-u="4.62,4.70" data-still></section>
+
+  <section id="philosophy" data-u="5,5.50"><div>
+    <div class="copy">
+      <p class="eye">Summer again</p>
+      <h2>What I believe in</h2>
+      <p class="hold">Text to come: personal philosophy and interests. A few calm lines, with room around them.</p>
+    </div>
+  </div></section>
+</main>
+
+<aside class="dock" id="dock" aria-label="Light and season">
+  <button id="open" aria-expanded="false" aria-controls="panel" aria-label="Change light and season"><i id="sunDot"></i><span id="now">Spring, dawn</span><svg viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1 6.5 6 1.5l5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+  <div class="panel" id="panel" hidden>
+    <label class="time"><span>Hour <b id="hourOut">12:00</b></span><input id="hour" type="range" min="0" max="24" step=".05" value="12"></label>
+    <div class="seg" role="group" aria-label="Season"><button data-season="spring">Spring</button><button data-season="summer">Summer</button><button data-season="autumn">Autumn</button><button data-season="winter">Winter</button></div>
+    <label class="time"><span>Clouds</span><input id="cloud" type="range" min="0" max="1" step=".01" value=".35"></label>
+    <div class="row"><button id="live">Right now</button><button id="day" aria-pressed="false">Play a day</button><button id="words" aria-pressed="false">Hide text</button></div>
+    <button id="back" class="quiet">Follow the scroll again</button>
+  </div>
+</aside>
+<p id="err" hidden>This scene needs WebGL 2, which this browser has turned off.</p>
+<script src="kit.js"></script><script src="shaders.js"></script><script src="engine.js"></script>
+<script src="models/trees.js"></script><script src="models/boats.js"></script><script src="models/backdrop.js"></script>
+<script src="models/riddarholmen.js"></script><script src="models/skeppsbron.js"></script><script src="models/albanova.js"></script><script src="models/sports.js"></script><script src="models/cityhall.js"></script><script src="models/archipelago.js"></script>
+<script src="world.js"></script><script src="life.js"></script><script src="page.js"></script>
+</body>
+</html>
