@@ -7,7 +7,7 @@ Live at [posmitny.com](https://posmitny.com).
 
 - **Work** (`/`): introduction, projects, experience and contact, over a drawn landscape that follows the time of day.
 - **Me** (`/me`): one day on Fuerteventura in photographs.
-- **Photo editor** (`/fun/photo-editor`): styles, crop, tone and skin smoothing. Photos are edited in the browser and never uploaded.
+- **Photo editor** (`/fun/photo-editor`): styles, crop, tone and skin smoothing. Photos are edited in the browser and never uploaded. Skin smoothing downloads its face model from jsDelivr and Google the first time it is used.
 
 ## Stack
 
@@ -19,10 +19,10 @@ Hosted on Vercel, with Vercel Analytics.
 | Path | What lives there |
 |---|---|
 | `src/app/` | Routes, metadata, sitemap and robots. `(site)` holds the pages with the common header and footer, `(darkroom)` the full-screen editor. |
-| `src/content/` | All copy and links, apart from the code, so another language can be added next to it. |
+| `src/content/` | Shared copy, photo captions and links. Some page text still lives in the components. |
 | `src/lib/modes.ts` | Time-of-day modes: dawn, midday, golden hour, storm and night. One source for the landscape and the colours of the page. |
 | `src/components/scene/` | The landscape, drawn on a canvas. |
-| `src/components/fun/` | The photo editor. Skin smoothing and JPEG export run in web workers, so the interface stays responsive. |
+| `src/components/fun/` | The photo editor. The heavy part of skin smoothing and the JPEG export run in web workers where the browser supports it. |
 
 Exported JPEGs carry no EXIF data, so a photo does not reveal where it was taken.
 
